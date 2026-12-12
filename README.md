@@ -15,42 +15,21 @@ An articulated, wheeled robot for uneven terrain. I took the chassis from CAD an
 
 <div align="center">
   <img src="images/snake-robot/boulder-approach.webp" alt="Snake robot approaching the boulder across the grass" width="48%" loading="lazy" />
-  <img src="images/snake-robot/boulder-reference.webp" alt="Boulder used in the outdoor field test" width="48%" loading="lazy" />
-</div>
-
-<div align="center">
-  <img src="images/snake-robot/mixed-terrain.webp" alt="Snake robot on a mix of grass and loose soil" width="48%" loading="lazy" />
   <img src="images/snake-robot/grass-overhead.webp" alt="Overhead photo of the chassis on grass" width="48%" loading="lazy" />
 </div>
 
 <div align="center">
   <img src="images/snake-robot/cad-articulated.webp" alt="CAD model of the articulated chassis in a turned pose" width="48%" loading="lazy" />
-  <img src="images/snake-robot/cad-side-profile.webp" alt="Side profile of the wheeled modules in CAD" width="48%" loading="lazy" />
-</div>
-
-<div align="center">
   <img src="images/snake-robot/bench-articulation.webp" alt="Assembled snake robot bent on a workbench" width="48%" loading="lazy" />
-  <img src="images/snake-robot/bench-wiring.webp" alt="Close-up of the wiring and wheels across the assembled modules" width="48%" loading="lazy" />
 </div>
 
 <div align="center">
   <img src="images/snake-robot/depth-obstacle.webp" alt="Camera image and depth estimate of a boulder" width="48%" loading="lazy" />
-  <img src="images/snake-robot/depth-vegetation.webp" alt="Camera image and depth estimate of nearby vegetation" width="48%" loading="lazy" />
-</div>
-
-<div align="center">
   <img src="images/snake-robot/terrain-mesh-textured.webp" alt="Textured 3D mesh of the boulder and surrounding terrain" width="48%" loading="lazy" />
-  <img src="images/snake-robot/terrain-mesh-wireframe.webp" alt="Wireframe mesh reconstructed from the terrain scene" width="48%" loading="lazy" />
 </div>
 
 <div align="center">
   <img src="images/snake-robot/terrain-point-cloud.webp" alt="Terrain point cloud with an estimated camera path" width="48%" loading="lazy" />
-  <img src="images/snake-robot/depth-close-range.webp" alt="Camera and depth views of nearby surfaces" width="48%" loading="lazy" />
-</div>
-
-<div align="center">
-  <img src="images/snake-robot/mechanical-drawing.webp" alt="Dimensioned mechanical drawing of the segmented chassis" width="48%" loading="lazy" />
-  <img src="images/snake-robot/grass-video-poster.webp" alt="Overhead frame from the grass field trial" width="48%" loading="lazy" />
 </div>
 
 ---
@@ -66,17 +45,7 @@ A compact rover for underground pipe inspection. Our team built it with two pan-
 
 <div align="center">
   <img src="images/underground-sewage-bot/prototype-overhead.jpg" alt="Overhead view of the rover chassis and electronics" width="48%" loading="lazy" />
-  <img src="images/underground-sewage-bot/prototype-front.jpg" alt="Front view of the assembled rover" width="48%" loading="lazy" />
-</div>
-
-<div align="center">
   <img src="images/underground-sewage-bot/pipe-inspection-view.png" alt="Annotated camera feed looking down the pipe" width="48%" loading="lazy" />
-  <img src="images/underground-sewage-bot/sensor-mast.webp" alt="Side view of the rover's raised sensor mast" width="48%" loading="lazy" />
-</div>
-
-<div align="center">
-  <img src="images/underground-sewage-bot/rover-cad-top.png" alt="Top view of the rover chassis in CAD" width="48%" loading="lazy" />
-  <img src="images/underground-sewage-bot/chassis-drawing.png" alt="Annotated top view of the rover chassis" width="48%" loading="lazy" />
 </div>
 
 ---
