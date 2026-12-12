@@ -1,8 +1,8 @@
 # Fruit-Harvesting Robot
 
-[← Back to the portfolio](../README.md)
+[← Back to the portfolio](../README.md) · [Project repository ↗](https://github.com/Prathviraj-mv/Vision-Guided-Mobile-Platform-with-Hybrid-Robotic-Workspace-for-Autonomous-Fruit-Harvesting)
 
-A mobile robotics prototype for apple harvesting. The project pairs a wheeled chassis with an articulated manipulator so the picking head can be positioned from the same platform.
+A vision-guided mobile robotics prototype for apple harvesting. The project pairs a wheeled chassis with an articulated manipulator and uses computer vision and motion control to position the picking head. Our team placed **first at Haxrl8**, a 24-hour hackathon at MIT, Mysore.
 
 ## Assembled prototype
 

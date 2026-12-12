@@ -1,8 +1,8 @@
 # Underground Sewage Bot
 
-[← Back to the portfolio](../README.md)
+[← Back to the portfolio](../README.md) · [Project repository ↗](https://github.com/Prathviraj-mv/Underground-drainage-and-sewer-Health-Monitoring-Robot)
 
-A wheeled inspection rover prototype for viewing the inside of underground sewage pipes. The project combines a compact chassis, a raised sensor mast, and a camera interface for reviewing pipe footage.
+A wheeled inspection rover prototype for viewing the inside of underground sewage pipes. Our team built it with two pan-tilt cameras and a three-servo arm, and won the **SUSTAINIQ 2026** hackathon.
 
 ## Rover build
 
@@ -14,6 +14,6 @@ A wheeled inspection rover prototype for viewing the inside of underground sewag
 
 ## Pipe inspection view
 
-The demo interface places annotations over a camera view looking down a pipe. The screenshot shows the operator-facing view alongside a separate visualization.
+The rover uses YOLO to flag possible defects in the camera feed. Depth Anything V2 estimates scene depth, and optical flow helps visualize motion. The demo interface overlays detections on the camera view looking down the pipe.
 
 ![Inspection interface showing an annotated camera view looking down the pipe](../images/underground-sewage-bot/pipe-inspection-view.png)

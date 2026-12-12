@@ -1,40 +1,31 @@
-<h1 align="center">Prathvi Raj M V</h1>
+<h1><img src="images/profile/from-bench-to-field.png" width="896" alt="Prathvi Raj M V / Chappie — From bench to field."></h1>
 
-<p align="center"><strong>Robotics · Embedded Systems · Computer Vision</strong></p>
+**Robotics / Embedded Systems / Computer Vision**
 
-<p align="center">
-  I build robots that move through real environments, from boulders and pipes to farms and railway tracks.
-</p>
+I’m Prathvi Raj, also known as Chappie. I build robots, design their electronics, and write the firmware that runs them.
 
-<p align="center">
-  <a href="#snake-robot">🐍 Snake Robot</a> &nbsp;·&nbsp;
-  <a href="projects/underground-sewage-bot.md">🛠️ Sewage Bot</a> &nbsp;·&nbsp;
-  <a href="projects/fruit-harvesting.md">🍎 Fruit Harvesting</a> &nbsp;·&nbsp;
-  <a href="#project-index">Project Index</a> &nbsp;·&nbsp;
-  <a href="#about-me">About Me</a>
-</p>
-
----
+[Selected work](#snake-robot) · [Project index](#project-index) · [About me](#about-me) · [Portfolio source](https://github.com/Prathviraj-mv/Responsive-portfolio)
 
 ## Snake Robot
 
-An articulated, wheeled robot for uneven terrain. I took the segmented chassis from CAD and bench assembly to field trials on grass, loose soil, and rocks. The perception work includes side-by-side camera and depth views, a terrain point cloud, and a textured 3D mesh of the boulder test scene.
+<table>
+  <tr>
+    <td width="67%" valign="middle">
+      <a href="projects/snake-robot.md"><img src="images/snake-robot/rocky-terrain.webp" alt="Red and black articulated snake robot crossing a bed of rocks" width="560"></a>
+    </td>
+    <td width="33%" valign="middle">
+      <a href="images/snake-robot/boulder-climb.webp"><img src="images/snake-robot/boulder-climb.webp" alt="The front modules of the snake robot climbing a boulder from the grass" width="280"></a>
+      <br>
+      <a href="images/snake-robot/cad-articulated.webp"><img src="images/snake-robot/cad-articulated.webp" alt="CAD model of the wheeled snake chassis in an articulated pose" width="280"></a>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="projects/snake-robot.md">
-    <img src="images/snake-robot/boulder-climb.webp" alt="The front segments of the snake robot climb onto a boulder while the rear segments remain on the grass" width="820">
-  </a>
-  <br>
-  <em>Boulder trial. The front modules are on the rock while the rear modules are still on the grass.</em>
-</p>
+An articulated, wheeled robot for uneven terrain. I took the segmented chassis from CAD and bench assembly to field trials on grass, loose soil, and rocks. The perception work captures the boulder scene as depth views, a point cloud, and a textured 3D mesh.
 
-<p align="center">
-  <strong><a href="images/snake-robot/grass-field-test.mp4">▶ Watch the grass field test</a></strong>
-  &nbsp;·&nbsp;
-  <a href="projects/snake-robot.md">Explore the build, CAD, and terrain reconstruction</a>
-</p>
+[**Project details ↗**](projects/snake-robot.md) · [▶ Watch the grass field test](images/snake-robot/grass-field-test.mp4)
 
-## More Featured Builds
+## More Selected Work
 
 <table>
   <tr>
@@ -42,17 +33,17 @@ An articulated, wheeled robot for uneven terrain. I took the segmented chassis f
       <a href="projects/underground-sewage-bot.md">
         <img src="images/underground-sewage-bot/prototype.webp" alt="Wheeled sewage inspection rover with its sensor assembly on the bench" width="360">
       </a>
-      <h3>🛠️ Underground Sewage Bot</h3>
-      <p>A compact inspection rover built around a wheeled chassis and a raised sensor mast. The project gallery pairs the physical build with chassis CAD and a camera view from a pipe inspection demo.</p>
-      <a href="projects/underground-sewage-bot.md"><strong>See the rover and inspection view →</strong></a>
+      <h3>Underground Sewage Bot</h3>
+      <p>A compact rover that uses cameras and computer vision to flag possible defects in pipes. Our team won SUSTAINIQ 2026 with this build.</p>
+      <a href="projects/underground-sewage-bot.md"><strong>Project details ↗</strong></a>
     </td>
     <td width="50%" valign="top">
       <a href="projects/fruit-harvesting.md">
         <img src="images/fruit-harvesting/apple-harvester.webp" alt="Fruit-harvesting prototype with a black manipulator mounted on a red mobile chassis" width="360">
       </a>
-      <h3>🍎 Fruit-Harvesting Robot</h3>
-      <p>A mobile prototype for apple harvesting. A wheeled base carries the manipulator, which is shown as both a CAD model and an assembled prototype.</p>
-      <a href="projects/fruit-harvesting.md"><strong>See the prototype and arm CAD →</strong></a>
+      <h3>Fruit-Harvesting Robot</h3>
+      <p>A vision-guided mobile prototype with a robotic arm for picking fruit. Our team placed first at Haxrl8 in Mysore.</p>
+      <a href="projects/fruit-harvesting.md"><strong>Project details ↗</strong></a>
     </td>
   </tr>
 </table>
@@ -107,11 +98,21 @@ An articulated, wheeled robot for uneven terrain. I took the segmented chassis f
 
 ## About Me
 
-I studied engineering at **JSS Science and Technology University** (CGPA 9.35) and worked on NAND subsystem validation as a **firmware intern at Western Digital**.
+**I work across mechanics, circuits, and code.** I like sketching the mechanism, building the electronics, writing the firmware, and seeing what happens when it leaves the bench.
 
-- **2026 BIRAC E-YUVA Fellow** for work on smart telemetric hydro-storage orthodontic appliances.
-- **Two IEEE papers** on space robotics and agricultural automation.
-- **Two patent applications** covering bio-inspired fin design and smart telemetric hydro-storage.
-- **Four hackathon wins** at Creat-a-thon, TECHNOTSAV, EPOCH, and Project Expo.
+### Education & Experience
 
-[Find me on GitHub](https://github.com/Prathviraj-mv)
+| Where | Work |
+| --- | --- |
+| **JSS Science and Technology University** | B.E. in Electronics & Communication Engineering, 2023–2027 · CGPA 9.35 |
+| **Texas Instruments** | Incoming intern |
+| **Western Digital** | Firmware summer intern. Validated NAND storage firmware and built Python tools to parse and visualize SSD metadata for debugging. |
+
+### Research & Recognition
+
+- **2026 BIRAC E-YUVA Fellow** for work on a smart telemetric hydro-storage orthodontic appliance.
+- **IEEE papers** on spacecraft inspection with six-legged swarm robots and autonomous root-vegetable harvesting, plus research on railway track defect detection.
+- **Patent applications** for bio-inspired fin design and smart telemetric hydro-storage.
+- **Competition wins** at SUSTAINIQ 2026, Haxrl8, Creat-a-thon 7.0, TECHNOTSAV, EPOCH ’26, and Project Expo.
+
+[GitHub](https://github.com/Prathviraj-mv) · [LinkedIn](https://www.linkedin.com/in/prathvi-raj-mv-a81477243/) · [Portfolio source](https://github.com/Prathviraj-mv/Responsive-portfolio)
