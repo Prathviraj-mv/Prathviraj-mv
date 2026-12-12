@@ -267,9 +267,10 @@ Built a quadcopter around an STM32 flight controller. Has flight control systems
 
 ## Achievements
 
-- **Competition wins** at SUSTAINIQ 2026, Haxrl8, Creat-a-thon 7.0, TECHNOTSAV, EPOCH ’26, and Project Expo.
-- **Patent applications** for bio-inspired fin design and smart telemetric hydro-storage.
-- **IEEE papers** on spacecraft inspection with six-legged swarm robots and autonomous root-vegetable harvesting.
+- **5 hackathon wins** at SUSTAINIQ 2026, Haxrl8, Creat-a-thon 7.0, TECHNOTSAV, and EPOCH ’26.
+- **3 research papers** on six-legged swarm robots for spacecraft inspection, autonomous root-vegetable harvesting, and railway track defect detection.
+- **3 patent filings** for bio-inspired fin design, smart telemetric hydro-storage, and a thermoelectric temperature controller.
+- **Project Expo winner** for the STM32-based Active Fin Stabilization project.
 - **2026 BIRAC E-YUVA Fellow** for work on a smart telemetric hydro-storage orthodontic appliance.
 
 ## Background
